@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36603.0 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "TipCalculator.Gui", "TipCalculator.Gui\TipCalculator.Gui.csproj", "{AD953B3B-B1FA-4931-958E-09BBD0BD8B71}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{AD953B3B-B1FA-4931-958E-09BBD0BD8B71}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{AD953B3B-B1FA-4931-958E-09BBD0BD8B71}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{AD953B3B-B1FA-4931-958E-09BBD0BD8B71}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{AD953B3B-B1FA-4931-958E-09BBD0BD8B71}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E130E08D-EE06-43CE-827F-8CAA63861A07}
+	EndGlobalSection
+EndGlobal
