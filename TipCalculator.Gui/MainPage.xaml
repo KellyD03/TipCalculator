@@ -2,21 +2,113 @@
 <ContentPage xmlns="http://schemas.microsoft.com/dotnet/2021/maui"
              xmlns:x="http://schemas.microsoft.com/winfx/2009/xaml"
              x:Class="TipCalculator.Gui.MainPage"
-             Title ="Calculadora de propinas">
+             Title ="Calculadora de propinas"
+             Shell.TitleColor="Lavender">
 
     <ScrollView>
-        <VerticalStackLayout>
+        <VerticalStackLayout
+            Margin="24"
+            Spacing="32">
             <Border
-                Stroke="Black">
+                Stroke="Black"
+                Padding="16">
+                <Border.StrokeShape>
+                    <RoundRectangle CornerRadius="10"/>
+                </Border.StrokeShape>
 
                 <Grid
                     RowDefinitions="Auto,Auto,Auto"
-                    ColumnDefinitions="Auto, *">
+                    ColumnDefinitions="Auto, *"
+                    RowSpacing="5"
+                    ColumnSpacing="4">
 
                     <Label
-                        Text="Importe del consumo:"/>
+                        Text="Importe del consumo:"
+                        VerticalOptions="Center"
+                        HorizontalOptions="End"/>
                     <Entry
-                       Grid.Column="1"/>
+                       Grid.Column="1"
+                       BackgroundColor="LightGray"/>
+                    <Label
+                        Text="# de personas:"
+                        Grid.Row="1"
+                        VerticalOptions="Center"
+                        HorizontalOptions="End"/>
+                    <Entry
+                       Grid.Row="1"
+                       Grid.Column="1"
+                       BackgroundColor="LightGray"/>
+                    <Label
+                        Text="% Propina:"
+                        Grid.Row="2"
+                        VerticalOptions="Center"
+                        HorizontalOptions="End"/>
+                    <Entry
+                       Grid.Row="2"
+                       Grid.Column="1"
+                       BackgroundColor="LightGray"/>
+
+                </Grid>
+                
+            </Border>
+            <HorizontalStackLayout
+                HorizontalOptions="Center"
+                Spacing="40">
+                <Button
+                    Text="Calcular"/>
+                <Button
+                    Text= "Limpiar" />
+            </HorizontalStackLayout>
+            <Border
+                Padding="16">
+               
+                <Grid
+                    RowDefinitions="Auto, Auto, Auto, Auto"
+                    ColumnDefinitions="*,*"
+                    RowSpacing="8">
+
+                    <Label
+                        Text="Importe de la propina:"
+                        FontSize="Small"/>
+                    <Label
+                        Text="$131.25"
+                        Grid.Column="1"
+                        HorizontalOptions="End"
+                        FontSize="Small"
+                        FontAttributes="Bold"/>
+                    <Label
+                        Text="Propina por persona:"
+                        Grid.Row="1"
+                        FontSize="Small"/>
+                    <Label
+                        Text="$131.25"
+                        Grid.Column="1"
+                        Grid.Row="1"                        
+                        HorizontalOptions="End"
+                        FontSize="Small"
+                        FontAttributes="Bold"/>
+                    <Label
+                        Text="Importe Total:"
+                        Grid.Row="2"
+                        FontSize="Small"/>
+                    <Label
+                        Text="$131.25"
+                        Grid.Column="1"
+                        Grid.Row="2"                        
+                        HorizontalOptions="End"
+                        FontSize="Small"
+                        FontAttributes="Bold"/>
+                    <Label
+                        Text="Importe total por persona"
+                        Grid.Row="3"
+                        FontSize="Small"/>
+                    <Label
+                        Text="$335.42"
+                        Grid.Column="1"
+                        Grid.Row="3"                        
+                        HorizontalOptions="End"
+                        FontSize="Small"
+                        FontAttributes="Bold"/>
 
                 </Grid>
             </Border>
