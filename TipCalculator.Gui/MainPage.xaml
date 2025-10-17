@@ -27,26 +27,32 @@
                         VerticalOptions="Center"
                         HorizontalOptions="End"/>
                     <Entry
+                       TextColor="Black"
                        Grid.Column="1"
-                       BackgroundColor="LightGray"/>
+                       BackgroundColor="LightGray"
+                       x:Name="ConsumoEntry"/>
                     <Label
                         Text="# de personas:"
                         Grid.Row="1"
                         VerticalOptions="Center"
                         HorizontalOptions="End"/>
                     <Entry
+                       TextColor="Black"
                        Grid.Row="1"
                        Grid.Column="1"
-                       BackgroundColor="LightGray"/>
+                       BackgroundColor="LightGray"
+                       x:Name="PersonasEntry"/>
                     <Label
                         Text="% Propina:"
                         Grid.Row="2"
                         VerticalOptions="Center"
                         HorizontalOptions="End"/>
                     <Entry
+                       TextColor="Black"
                        Grid.Row="2"
                        Grid.Column="1"
-                       BackgroundColor="LightGray"/>
+                       BackgroundColor="LightGray"
+                       x:Name="PropinaEntry"/>
 
                 </Grid>
                 
@@ -55,9 +61,11 @@
                 HorizontalOptions="Center"
                 Spacing="40">
                 <Button
-                    Text="Calcular"/>
+                    Text="Calcular"
+                    Clicked="OnCalcularButton_Clicked"/>
                 <Button
-                    Text= "Limpiar" />
+                    Text= "Limpiar" 
+                    Clicked="OnLimpiarInformacionButtonCliked"/>
             </HorizontalStackLayout>
             <Border
                 Padding="16">
@@ -75,7 +83,8 @@
                         Grid.Column="1"
                         HorizontalOptions="End"
                         FontSize="Small"
-                        FontAttributes="Bold"/>
+                        FontAttributes="Bold"
+                        x:Name="ImportePropinaLabel"/>
                     <Label
                         Text="Propina por persona:"
                         Grid.Row="1"
@@ -86,7 +95,8 @@
                         Grid.Row="1"                        
                         HorizontalOptions="End"
                         FontSize="Small"
-                        FontAttributes="Bold"/>
+                        FontAttributes="Bold"
+                        x:Name="PropinaPorPersonaLabel"/>
                     <Label
                         Text="Importe Total:"
                         Grid.Row="2"
@@ -97,7 +107,8 @@
                         Grid.Row="2"                        
                         HorizontalOptions="End"
                         FontSize="Small"
-                        FontAttributes="Bold"/>
+                        FontAttributes="Bold"
+                        x:Name="ImporteTotalLabel"/>
                     <Label
                         Text="Importe total por persona"
                         Grid.Row="3"
@@ -108,7 +119,8 @@
                         Grid.Row="3"                        
                         HorizontalOptions="End"
                         FontSize="Small"
-                        FontAttributes="Bold"/>
+                        FontAttributes="Bold"
+                        x:Name="TotalPorPersonaLabel"/>
 
                 </Grid>
             </Border>
